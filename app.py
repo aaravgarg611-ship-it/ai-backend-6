@@ -27,7 +27,8 @@ def ask():
             return jsonify({"reply": "Please ask something."})
 
         completion = client.chat.completions.create(
-            model="llama3-70b-8192",
+            model="model="llama-3.1-70b-versatile",
+",
             messages=[
                 {"role": "system", "content": "You are a helpful AI assistant."},
                 {"role": "user", "content": user_msg}
